@@ -1,0 +1,3 @@
+This is my first Git file.
+Learning step by step.
+Another line after staging
