@@ -1,4 +1,4 @@
 This is my first Git file.
 Learning step by step.
 Another line after staging
-i will commit this line again!
+this is ver 2.0
